@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Data: never commit customer data
+*.db
+*.db.*
+*.sqlite*
+recordings/
+voice_samples/
+*backup*
+*.log
+
+# Builds and tools
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+.claude/
+.vscode/
+.idea/
+.DS_Store
