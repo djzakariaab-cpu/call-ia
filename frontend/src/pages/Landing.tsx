@@ -320,10 +320,10 @@ const Landing = () => {
                   <div className="flex items-center justify-between mb-5">
                     <div className="flex items-center">
                       <div className="h-11 w-11 rounded-full bg-gradient-to-br from-indigo-500 to-fuchsia-500 flex items-center justify-center text-white font-bold shadow-lg shadow-indigo-500/40">
-                        MT
+                        SR
                       </div>
                       <div className="ml-3">
-                        <p className="text-sm font-semibold text-white">Marie Tremblay</p>
+                        <p className="text-sm font-semibold text-white">Sofia Rossi</p>
                         <p className="text-xs text-slate-500">+1 202 555 0182</p>
                       </div>
                     </div>
@@ -853,9 +853,9 @@ const Landing = () => {
                 </div>
                 <div className="mt-4 rounded-xl border border-white/[0.07] bg-white/[0.03] p-2">
                   {[
-                    { n: 'Marie Tremblay', s: en ? 'Interested' : 'Intéressé', c: 'text-emerald-300', t: '02:47' },
-                    { n: 'Jean Côté', s: en ? 'Callback' : 'Rappel', c: 'text-amber-300', t: '01:12' },
-                    { n: 'Sophie Roy', s: en ? 'Not interested' : 'Pas intéressé', c: 'text-slate-400', t: '00:48' },
+                    { n: 'Sofia Rossi', s: en ? 'Interested' : 'Intéressé', c: 'text-emerald-300', t: '02:47' },
+                    { n: 'Daniel Nguyen', s: en ? 'Callback' : 'Rappel', c: 'text-amber-300', t: '01:12' },
+                    { n: 'Emily Carter', s: en ? 'Not interested' : 'Pas intéressé', c: 'text-slate-400', t: '00:48' },
                   ].map((r) => (
                     <div key={r.n} className="flex items-center justify-between px-3 py-2 text-sm">
                       <span className="text-slate-200">{r.n}</span>
@@ -996,16 +996,16 @@ const Landing = () => {
                   {/* Agent cards */}
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     {[
-                      { name: en ? 'Sales — Internet' : 'Ventes — Internet', voice: 'Manon', llm: 'Gemini 2.5', hue: 0 },
-                      { name: en ? 'Loyalty — Win-back' : 'Fidélité — Reconquête', voice: 'Antoine', llm: 'Claude Sonnet', hue: 150 },
-                      { name: en ? 'Support — Billing' : 'Soutien — Facturation', voice: 'Charlotte', llm: 'Gemini 2.5', hue: 260 },
+                      { name: en ? 'Sales — Internet' : 'Ventes — Internet', voice: 'Emma', llm: 'Gemini 3.8 Flash', hue: 0 },
+                      { name: en ? 'Loyalty — Win-back' : 'Fidélité — Reconquête', voice: 'Alexander', llm: 'Claude Sonnet', hue: 150 },
+                      { name: en ? 'Support — Billing' : 'Support — Facturation', voice: 'Maya', llm: 'Gemini 3.8 Flash', hue: 260 },
                     ].map((a) => (
                       <div key={a.name} className="rounded-xl border border-white/[0.07] bg-white/[0.03] p-4">
                         <OrbGL size={44} ring hue={a.hue} className="mb-3" />
                         <p className="text-sm font-semibold text-white truncate">{a.name}</p>
                         <div className="mt-2 flex flex-wrap gap-1.5">
                           <span className="inline-flex items-center rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/20 px-2 py-0.5 text-[10px]">
-                            FR
+                            EN
                           </span>
                           <span className="inline-flex items-center rounded-full bg-fuchsia-500/15 text-fuchsia-300 border border-fuchsia-400/20 px-2 py-0.5 text-[10px]">
                             {a.voice}
@@ -1040,7 +1040,7 @@ const Landing = () => {
                 <div className="flex items-center justify-between mb-4">
                   <p className="text-sm font-semibold text-white flex items-center">
                     <UsersRound className="h-4 w-4 mr-2 text-indigo-300" />
-                    Acme Télécom
+                    Acme Telecom
                   </p>
                   <span className="text-[10px] text-slate-400 border border-white/10 rounded-full px-2 py-0.5">
                     {en ? 'Workspace' : 'Espace'}
@@ -1048,9 +1048,9 @@ const Landing = () => {
                 </div>
                 <div className="space-y-2">
                   {[
-                    { n: 'Sophie Bélanger', e: 'sophie@acme.com', r: en ? 'Owner' : 'Propriétaire', c: 'text-amber-300' },
-                    { n: 'Marc Côté', e: 'marc@acme.com', r: 'Admin', c: 'text-indigo-300' },
-                    { n: 'Léa Gagnon', e: 'lea@acme.com', r: en ? 'Member' : 'Membre', c: 'text-slate-300' },
+                    { n: 'Sophie Laurent', e: 'sophie@acme.com', r: en ? 'Owner' : 'Propriétaire', c: 'text-amber-300' },
+                    { n: 'Marco Silva', e: 'marco@acme.com', r: 'Admin', c: 'text-indigo-300' },
+                    { n: 'Leah Kim', e: 'leah@acme.com', r: en ? 'Member' : 'Membre', c: 'text-slate-300' },
                   ].map((m) => (
                     <div
                       key={m.e}

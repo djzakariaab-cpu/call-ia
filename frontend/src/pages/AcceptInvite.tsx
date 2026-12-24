@@ -131,7 +131,7 @@ const AcceptInvite = () => {
                 <input
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder={en ? 'Jane Doe' : 'Marie Tremblay'}
+                  placeholder={en ? 'Jane Doe' : 'Sofia Rossi'}
                   className="input-glass"
                   autoFocus
                 />
